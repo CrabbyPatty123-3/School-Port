@@ -33,3 +33,9 @@ Next: inspect repository and assets, then create the visual prototype for approv
 - Rechecked current Markdown. Day 1 now includes the full MarioSoft paragraph and Basilica visit, and all three daily reflections are present. This supersedes the previous incomplete-entry note.
 - Replaced the overall prompt in content/reflection.md with a first-person draft based on the student's journal observations and goals. Left all daily files untouched.
 - Production build passed. Compared the rendered entries and all three closing paragraphs with the source in local Chrome at 1366 and 390 px. Both passed without horizontal page overflow. Student review of the closing draft and privacy review remain before publication.
+
+## 2026-12-14 · Netlify missing photo fix
+
+- Confirmed Git excluded both photo folders while the build required the original JPEGs. Updated .gitignore, package.json, images.mjs and README. Development and production now check exact WebP filenames. Regeneration from local originals is explicit via npm run images.
+- Formatting, TypeScript and production build passed. Built a temporary copy of tracked and eligible untracked files without portfolioAssets using installed dependencies. Verified 42 WebPs with no EXIF or XMP in its output. Withheld one copy to confirm the check identified the missing file.
+- Local changes only. Review visible faces and certificate signatures before publishing. A Git deployment needs the WebPs and code changes committed and pushed. Manual deployment can use dist. No remote deployment tested.

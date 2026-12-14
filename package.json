@@ -14,8 +14,9 @@
     "vite": "^7.3.8"
   },
   "scripts": {
-    "dev": "node images.mjs && vite",
-    "build": "node images.mjs && tsc && vite build",
+    "images": "node images.mjs",
+    "dev": "node images.mjs --check && vite",
+    "build": "node images.mjs --check && tsc && vite build",
     "preview": "vite preview",
     "check": "prettier --check src images.mjs check.mjs && tsc",
     "test": "node check.mjs"
